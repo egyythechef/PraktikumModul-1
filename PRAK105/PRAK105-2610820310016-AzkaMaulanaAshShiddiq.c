@@ -1,7 +1,6 @@
 #include<stdio.h>
 
 int main(){
-    system("cls");
     int a, b, x, y, jumlah;
     a = 9;
     b = 5;
@@ -11,9 +10,9 @@ int main(){
 
     printf("Variabel a bernilai %d\n", a);
     printf("Variabel b bernilai %d\n", b);
-    printf("Variabel c bernilai %d\n", x);
-    printf("Variabel c bernilai %d\n", y);
-    printf("Hasil dari a ditambah b dikali x dan dibagi y adalah %d", jumlah);
+    printf("Variabel x bernilai %d\n", x);
+    printf("Variabel y bernilai %d\n", y);
+    printf("Total sisa bagi dari a dibagi b dan x dibagi y adalah %d", jumlah);
     
     return 0;
 }

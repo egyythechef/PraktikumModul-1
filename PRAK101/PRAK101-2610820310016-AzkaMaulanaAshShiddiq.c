@@ -1,7 +1,6 @@
 #include<stdio.h>
 
 int main(){
-    system("cls");
     int x, y, z, jumlah;
     x = 5;
     y = 7;

@@ -9,7 +9,7 @@ int main() {
     printf("Panjang sisi segitiga berturut-turut adalah %d, %d, dan %d\n", a, b, c);
     printf("Keliling Tanah Pak Dengklek adalah %d\n", keliling);
     printf("Harga tanah Per Meter adalah %d\n", harga);
-    printf("Jawaban:\n");
+    printf("Jawaban :\n");
     printf("Biaya yang diperlukan Pak Dengklek adalah : Rp %d\n", keliling * harga);
 
     return 0;
